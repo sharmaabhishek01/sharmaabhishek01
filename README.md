@@ -86,7 +86,7 @@ I'm an AI/ML Engineer with a strong foundation in **Machine Learning, Generative
 
 ## 📌 Featured Projects
 
-> ✏️ **Replace the placeholders below with your own projects** (repo name, one-line description, tech used).
+> ✏️ **** (repo name, one-line description, tech used).
 
 | Project | Description | Tech |
 |:--|:--|:--|
