@@ -90,9 +90,9 @@ I'm an AI/ML Engineer with a strong foundation in **Machine Learning, Generative
 
 | Project | Description | Tech |
 |:--|:--|:--|
-| 🔹 **[Project Name 1](https://github.com/sharmaabhishek01/REPO-NAME)** | RAG-based assistant for financial document analysis | `Python` `LangChain` `FastAPI` `React` |
-| 🔹 **[Project Name 2](https://github.com/sharmaabhishek01/REPO-NAME)** | AI-powered recommendation system | `Python` `scikit-learn` `Docker` |
-| 🔹 **[Project Name 3](https://github.com/sharmaabhishek01/REPO-NAME)** | Short description of what it solves | `PyTorch` `AWS` |
+| 🔹 **[Project 1](https://github.com/sharmaabhishek01/REPO-NAME)** | RAG-based assistant for financial document analysis | `Python` `LangChain` `FastAPI` `React` |
+| 🔹 **[Project 2](https://github.com/sharmaabhishek01/REPO-NAME)** | AI-powered recommendation system | `Python` `scikit-learn` `Docker` |
+| 🔹 **[Project 3](https://github.com/sharmaabhishek01/REPO-NAME)** | Short description of what it solves | `PyTorch` `AWS` |
 
 <!-- Tip: you can also pin your top 6 repos using the repo cards below
 <a href="https://github.com/sharmaabhishek01/REPO-NAME">
