@@ -136,8 +136,8 @@ Short description of the problem it solves.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
+<img height="170" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="170" src="./profile/top-langs.svg" alt="Top languages"/>
 
 <br/>
 
