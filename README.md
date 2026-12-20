@@ -1,146 +1,172 @@
-<h1 align="center">Abhishek Sharma</h1>
+<div align="center">
 
-<p align="center">
-  <b>AI / ML Engineer</b> &nbsp;/&nbsp; Generative AI &nbsp;/&nbsp; LLM Applications
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=280&section=header&text=Abhishek%20Sharma&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20LLM%20Applications&descSize=18&descAlignY=58" alt="Abhishek Sharma" width="100%"/>
 
-<p align="center">
-  I build RAG systems and LLM-powered products, and ship them to production.
-</p>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=22D3EE&center=true&vCenter=true&width=760&height=50&lines=Hi%2C+I'm+Abhishek+%F0%9F%91%8B;I+build+RAG+%26+LLM-powered+applications;I+turn+AI+research+into+real+products;FastAPI+%E2%80%A2+LangChain+%E2%80%A2+React+%E2%80%A2+Docker+%E2%80%A2+AWS" alt="Typing animation"/>
+</a>
 
-<p align="center">
-  <a href="mailto:abhisheksharma200202@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://x.com/Abhishe012001"><img src="https://img.shields.io/badge/X-111827?style=flat&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://www.youtube.com/@Abhisheksharma-2002"><img src="https://img.shields.io/badge/YouTube-111827?style=flat&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <!-- <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
-</p>
+<br/><br/>
 
-<br/>
+<a href="mailto:abhisheksharma200202@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-22D3EE?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
+<a href="https://x.com/Abhishe012001"><img src="https://img.shields.io/badge/X-Follow-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://www.youtube.com/@Abhisheksharma-2002"><img src="https://img.shields.io/badge/YouTube-Watch-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<!-- <a href="https://www.linkedin.com/in/YOUR-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> -->
 
-> [!NOTE]
-> **Open to AI/ML Engineer roles and collaborations.** Reach me at [abhisheksharma200202@gmail.com](mailto:abhisheksharma200202@gmail.com).
+</div>
 
 <br/>
 
-## Profile
-
-AI/ML Engineer with a strong foundation in **machine learning, generative AI and large language models**. I design **Retrieval-Augmented Generation (RAG)** pipelines and LLM applications with **LangChain**, expose them through **FastAPI**, build interfaces in **React**, and deploy with **Docker** and **AWS**.
-
-During my internship I built **AI-powered financial analysis and recommendation systems** for real-world use.
+<!-- ═════════ ABOUT ═════════ -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2000&pause=100&color=A78BFA&center=true&vCenter=true&width=420&height=40&repeat=false&lines=%F0%9F%9A%80+About+Me" alt="About Me"/>
+</div>
 
 <br/>
-
-## Snapshot
 
 <table>
 <tr>
-<td width="140"><b>Role</b></td>
-<td>AI & Machine Learning Engineer</td>
-</tr>
-<tr>
-<td><b>Focus</b></td>
-<td>Generative AI · LLMs · RAG systems · Full-stack AI applications</td>
-</tr>
-<tr>
-<td><b>Experience</b></td>
-<td>AI/ML Intern: financial analysis & recommendation systems</td>
-</tr>
-<tr>
-<td><b>Now</b></td>
-<td>Building scalable, production-ready AI applications</td>
-</tr>
-<tr>
-<td><b>Learning</b></td>
-<td>Agentic AI · LLM evaluation · MLOps · System design</td>
-</tr>
-</table>
+<td width="60%" valign="top">
 
-<br/>
+I'm an **AI/ML Engineer** with a strong foundation in **Machine Learning, Generative AI and Large Language Models**.
 
-## Skills
+I build intelligent applications with **Retrieval-Augmented Generation (RAG)**, **LangChain**, **FastAPI**, **React.js**, **Docker** and **AWS**.
 
-<table>
-<tr>
-<td width="200" valign="top"><b>Generative AI</b></td>
-<td>RAG pipelines · LangChain · Prompt engineering · Embeddings · Vector search · Hugging Face</td>
-</tr>
-<tr>
-<td valign="top"><b>Machine Learning</b></td>
-<td>Supervised & unsupervised learning · Deep learning · Feature engineering · Model evaluation</td>
-</tr>
-<tr>
-<td valign="top"><b>Frameworks</b></td>
-<td>PyTorch · TensorFlow · Keras · scikit-learn</td>
-</tr>
-<tr>
-<td valign="top"><b>Data</b></td>
-<td>NumPy · Pandas · SciPy · Matplotlib · Plotly · SQL · PostgreSQL</td>
-</tr>
-<tr>
-<td valign="top"><b>Backend & Frontend</b></td>
-<td>Python · FastAPI · JavaScript · React.js · Firebase</td>
-</tr>
-<tr>
-<td valign="top"><b>Cloud & DevOps</b></td>
-<td>AWS · Docker · Git · GitHub</td>
-</tr>
-</table>
+During my internship I developed AI-powered solutions for **real-world financial analysis and recommendation systems**.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,pytorch,tensorflow,react,fastapi,postgres,firebase,docker,aws,git,github&perline=12" alt="Tech stack"/>
-</p>
+</td>
+<td width="40%" valign="top">
 
-<br/>
-
-## Selected Work
-
-<!-- TODO: Replace each row with a real project. Keep the format: name, problem it solves, stack, result. -->
-
-| # | Project | What it does | Stack |
-|:-:|:--|:--|:--|
-| 01 | [**Project name**](https://github.com/sharmaabhishek01/REPO-NAME) | RAG-based assistant for financial document analysis | Python · LangChain · FastAPI · React |
-| 02 | [**Project name**](https://github.com/sharmaabhishek01/REPO-NAME) | AI-powered recommendation system | Python · scikit-learn · Docker |
-| 03 | [**Project name**](https://github.com/sharmaabhishek01/REPO-NAME) | Short description of the problem it solves | PyTorch · AWS |
-
-<p align="right"><a href="https://github.com/sharmaabhishek01?tab=repositories">All repositories →</a></p>
-
-<br/>
-
-## Approach
-
-```mermaid
-flowchart LR
-    A[Problem] --> B[Data & retrieval]
-    B --> C[Model / LLM]
-    C --> D[API]
-    D --> E[Interface]
-    E --> F[Container & deploy]
+```yaml
+role: AI & ML Engineer
+focus:
+  - Generative AI
+  - LLMs & RAG
+  - Full-stack AI apps
+now: Building production-ready AI
+learning:
+  - Agentic AI
+  - LLM Evaluation
+  - MLOps
+  - System Design
 ```
 
-I focus on the full path from problem to deployed product, not just the model.
+</td>
+</tr>
+</table>
 
 <br/>
 
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&theme=transparent&title_color=ffffff&text_color=9ca3af&icon_color=ffffff&hide_border=true&count_private=true&include_all_commits=true"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&theme=transparent&title_color=111827&text_color=4b5563&icon_color=111827&hide_border=true&count_private=true&include_all_commits=true"/>
-    <img height="170" src="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&theme=transparent&title_color=ffffff&text_color=9ca3af&hide_border=true&layout=compact"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&theme=transparent&title_color=111827&text_color=4b5563&hide_border=true&layout=compact"/>
-    <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&hide_border=true&layout=compact" alt="Top languages"/>
-  </picture>
-</p>
+<!-- ═════════ SKILLS ═════════ -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2000&pause=100&color=A78BFA&center=true&vCenter=true&width=420&height=40&repeat=false&lines=%F0%9F%9B%A0%EF%B8%8F+Tech+Stack" alt="Tech Stack"/>
+</div>
 
 <br/>
 
----
+<div align="center">
 
-<p align="center">
-  <b>Let's talk.</b><br/>
-  <a href="mailto:abhisheksharma200202@gmail.com">abhisheksharma200202@gmail.com</a>
-</p>
+<img src="https://skillicons.dev/icons?i=py,js,pytorch,tensorflow,react,fastapi,postgres,firebase,docker,aws,git,github&perline=12" alt="Core stack"/>
+
+<br/><br/>
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+</div>
+
+<br/>
+
+<!-- ═════════ PROJECTS ═════════ -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2000&pause=100&color=A78BFA&center=true&vCenter=true&width=480&height=40&repeat=false&lines=%F0%9F%93%8C+Featured+Projects" alt="Featured Projects"/>
+</div>
+
+<br/>
+
+<!-- TODO: Replace REPO-NAME and descriptions with your real projects.
+     Optional: use animated pinned cards instead:
+     <a href="https://github.com/sharmaabhishek01/REPO-NAME">
+       <img src="https://github-readme-stats.shion.dev/api/pin/?username=sharmaabhishek01&repo=REPO-NAME&theme=tokyonight&hide_border=true"/>
+     </a> -->
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 📑 [Project 1](https://github.com/sharmaabhishek01/REPO-NAME)
+RAG-based assistant for financial document analysis.
+
+`Python` `LangChain` `FastAPI` `React`
+
+</td>
+<td width="33%" valign="top">
+
+### 🎯 [Project 2](https://github.com/sharmaabhishek01/REPO-NAME)
+AI-powered recommendation system.
+
+`Python` `scikit-learn` `Docker`
+
+</td>
+<td width="33%" valign="top">
+
+### ☁️ [Project 3](https://github.com/sharmaabhishek01/REPO-NAME)
+Short description of the problem it solves.
+
+`PyTorch` `AWS`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ═════════ ACTIVITY ═════════ -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2000&pause=100&color=A78BFA&center=true&vCenter=true&width=480&height=40&repeat=false&lines=%F0%9F%93%8A+GitHub+Activity" alt="GitHub Activity"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=sharmaabhishek01&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<br/><br/>
+
+<!-- Contribution snake: needs the workflow file in .github/workflows/snake.yml (see snake.yml) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sharmaabhishek01/sharmaabhishek01/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sharmaabhishek01/sharmaabhishek01/output/github-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/sharmaabhishek01/sharmaabhishek01/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+<br/>
+
+<!-- ═════════ CONTACT ═════════ -->
+<div align="center">
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Open+to+AI%2FML+opportunities+%F0%9F%9A%80;Let's+build+something+intelligent+together." alt="Contact typing"/>
+</a>
+
+<br/>
+
+<a href="mailto:abhisheksharma200202@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-abhisheksharma200202%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=black" alt="Email me"/></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=120&section=footer&animation=twinkling" width="100%" alt="footer"/>
