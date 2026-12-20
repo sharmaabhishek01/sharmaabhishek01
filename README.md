@@ -1,196 +1,186 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Abhishek%20Sharma&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Generative%20AI%20%C2%B7%20LLM%20Applications&descSize=18&descAlignY=58" alt="Abhishek Sharma banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7C3AED,100:06B6D4&height=260&section=header&text=ABHISHEK%20SHARMA&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=AI%20%2F%20ML%20ENGINEER&descSize=20&descAlignY=62&descColor=ffffff" alt="Abhishek Sharma" width="100%"/>
+
+### `Generative AI` &nbsp;•&nbsp; `LLM Applications` &nbsp;•&nbsp; `RAG Systems` &nbsp;•&nbsp; `Full-Stack AI`
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+production-ready+RAG+%26+LLM+applications;From+research+idea+to+deployed+product;FastAPI+%C2%B7+LangChain+%C2%B7+React+%C2%B7+Docker+%C2%B7+AWS" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=I+build+AI+that+ships+to+production.;RAG+%C2%B7+LangChain+%C2%B7+FastAPI+%C2%B7+React;Docker+%C2%B7+AWS+%C2%B7+PyTorch+%C2%B7+TensorFlow" alt="Typing SVG"/>
 </a>
+
+<br/>
+
+[![Email](https://img.shields.io/badge/-Email-7C3AED?style=flat-square&logo=gmail&logoColor=white)](mailto:abhisheksharma200202@gmail.com)
+[![X](https://img.shields.io/badge/-X-0F172A?style=flat-square&logo=x&logoColor=white)](https://x.com/Abhishe012001)
+[![YouTube](https://img.shields.io/badge/-YouTube-DC2626?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@Abhisheksharma-2002)
+<!-- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-ID) -->
+
+</div>
+
+<br/>
+
+## ⌨️ `whoami`
+
+```bash
+$ whoami
+abhishek-sharma  # AI & Machine Learning Engineer
+
+$ cat focus.txt
+→ Generative AI & Large Language Models
+→ Retrieval-Augmented Generation (RAG)
+→ Full-stack AI apps: FastAPI + React + Docker + AWS
+
+$ cat experience.txt
+→ Built AI-powered financial analysis & recommendation systems (Internship)
+
+$ status --now
+● Building scalable, production-ready AI applications
+● Learning: Agentic AI · LLM Evaluation · MLOps · System Design
+● Open to AI/ML opportunities and collaborations
+```
+
+<br/>
+
+## ✨ What I Bring
+
+<table>
+<tr>
+<td align="center" width="25%">
+<h3>🧠</h3>
+<b>Generative AI</b><br/>
+<sub>RAG pipelines, LangChain workflows, prompt engineering</sub>
+</td>
+<td align="center" width="25%">
+<h3>⚙️</h3>
+<b>Machine Learning</b><br/>
+<sub>Supervised & unsupervised learning, deep learning, model evaluation</sub>
+</td>
+<td align="center" width="25%">
+<h3>🔌</h3>
+<b>Backend & APIs</b><br/>
+<sub>REST APIs with FastAPI, vector search, embeddings</sub>
+</td>
+<td align="center" width="25%">
+<h3>🚢</h3>
+<b>Deployment</b><br/>
+<sub>React frontends, Docker containers, AWS cloud</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=py,js,pytorch,tensorflow,react,fastapi,postgres,firebase,docker,aws,git,github&perline=12" alt="Core stack"/>
 
 <br/><br/>
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksharma200202@gmail.com)
-[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abhishe012001)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Abhisheksharma-2002)
-<!-- Add when ready:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-ID)
--->
-
-<p>
-  <a href="#-about">About</a> &nbsp;·&nbsp;
-  <a href="#-core-expertise">Expertise</a> &nbsp;·&nbsp;
-  <a href="#-tech-stack">Stack</a> &nbsp;·&nbsp;
-  <a href="#-featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#-github-activity">Activity</a> &nbsp;·&nbsp;
-  <a href="#-contact">Contact</a>
-</p>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 </div>
 
----
+<details>
+<summary><b>📚 Full skill breakdown</b> (click to expand)</summary>
 
-## 👋 About
+<br/>
 
-I'm an **AI/ML Engineer** focused on turning Generative AI into reliable, deployable products. I design and build **Retrieval-Augmented Generation (RAG)** systems and **LLM-powered applications**, and take them from prototype to production with **FastAPI, React, Docker and AWS**.
+| Category | Tools |
+|:--|:--|
+| **Languages** | Python, SQL, JavaScript |
+| **AI / ML / GenAI** | PyTorch, TensorFlow, Keras, scikit-learn, LangChain, Hugging Face |
+| **Data Science** | NumPy, Pandas, SciPy, Matplotlib, Plotly |
+| **Backend & Frontend** | FastAPI, React.js |
+| **Databases** | PostgreSQL, Firebase |
+| **Cloud & DevOps** | AWS, Docker, Git, GitHub |
 
-During my internship I built **AI-powered financial analysis and recommendation systems** for real-world use cases.
+</details>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
-**🎯 Currently**
-- Building scalable, production-ready AI applications
-- Developing RAG pipelines and LLM workflows
-
-</td>
-<td width="50%" valign="top">
-
-**🌱 Learning**
-- Agentic AI
-- LLM evaluation
-- MLOps
-- System design
-
-</td>
-</tr>
-</table>
-
-> 💡 *My approach: solve practical problems with AI, one deployable application at a time.*
-
----
-
-## 🧠 Core Expertise
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### Generative AI & LLMs
-- RAG pipelines
-- LangChain workflows
-- Prompt engineering
-- Embeddings & vector search
-
-</td>
-<td width="33%" valign="top">
-
-### Machine Learning
-- Supervised & unsupervised learning
-- Deep learning (PyTorch, TensorFlow, Keras)
-- Feature engineering
-- Model evaluation
-
-</td>
-<td width="33%" valign="top">
-
-### Full-Stack & Deployment
-- REST APIs with FastAPI
-- React.js frontends
-- Docker containerization
-- AWS cloud deployment
-
-</td>
-</tr>
-</table>
-
-### 🔄 Typical RAG Architecture I Build
+## 🏗️ How I Build RAG Systems
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#7C3AED','primaryTextColor':'#ffffff','lineColor':'#06B6D4','secondaryColor':'#0F172A','tertiaryColor':'#0F172A'}}}%%
 flowchart LR
-    A[📄 Documents] --> B[✂️ Chunking]
-    B --> C[🔢 Embeddings]
-    C --> D[(🗄️ Vector Store)]
-    E[💬 User Query] --> F[🔍 Retriever]
-    D --> F
-    F --> G[🤖 LLM + Prompt]
-    G --> H[✅ Grounded Answer]
+    A([Documents]) --> B[Chunk]
+    B --> C[Embed]
+    C --> D[(Vector DB)]
+    Q([Query]) --> R[Retrieve]
+    D --> R
+    R --> L[LLM]
+    L --> O([Grounded Answer])
 ```
 
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| | Technologies |
-|:--|:--|
-| **Languages** | ![Python](https://skillicons.dev/icons?i=py) ![JavaScript](https://skillicons.dev/icons?i=js) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **AI / ML** | ![PyTorch](https://skillicons.dev/icons?i=pytorch) ![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
-| **Data Science** | ![NumPy](https://skillicons.dev/icons?i=numpy) ![Pandas](https://skillicons.dev/icons?i=pandas) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) |
-| **Backend & Frontend** | ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![React](https://skillicons.dev/icons?i=react) |
-| **Databases** | ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Firebase](https://skillicons.dev/icons?i=firebase) |
-| **Cloud & DevOps** | ![AWS](https://skillicons.dev/icons?i=aws) ![Docker](https://skillicons.dev/icons?i=docker) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) |
-
-</div>
-
----
+<br/>
 
 ## 🚀 Featured Projects
 
-<!-- TODO: Replace REPO-NAME, titles, descriptions and tech with your real projects. Delete rows you don't need. -->
+<!-- TODO: Replace REPO-NAME and the text below with your real projects. -->
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 📑 [Project 1 — RAG Financial Assistant](https://github.com/sharmaabhishek01/REPO-NAME)
+#### 📑 [Project 1](https://github.com/sharmaabhishek01/REPO-NAME)
 RAG-based assistant for financial document analysis.
 
-`Python` `LangChain` `FastAPI` `React`
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🎯 [Project 2 — Recommendation System](https://github.com/sharmaabhishek01/REPO-NAME)
-AI-powered recommendation engine.
+#### 🎯 [Project 2](https://github.com/sharmaabhishek01/REPO-NAME)
+AI-powered recommendation system.
 
-`Python` `scikit-learn` `Docker`
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### ☁️ [Project 3 — Your Project Name](https://github.com/sharmaabhishek01/REPO-NAME)
+#### ☁️ [Project 3](https://github.com/sharmaabhishek01/REPO-NAME)
 Short description of the problem it solves.
 
-`PyTorch` `AWS`
-
-</td>
-<td width="50%" valign="top">
-
-### 🔭 More on my profile
-Browse all repositories for experiments, notebooks and applications.
-
-[**View all repositories →**](https://github.com/sharmaabhishek01?tab=repositories)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 </td>
 </tr>
 </table>
 
----
+<div align="right"><a href="https://github.com/sharmaabhishek01?tab=repositories"><b>View all repositories →</b></a></div>
 
-## 📊 GitHub Activity
+<br/>
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=sharmaabhishek01&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
----
-
-## 📬 Contact
+## 📈 GitHub Stats
 
 <div align="center">
 
-**Open to AI/ML roles, collaborations and interesting problems to solve.**
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=sharmaabhishek01&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sharmaabhishek01&theme=radical&hide_border=true&layout=compact" alt="Top languages"/>
 
-[![Email me](https://img.shields.io/badge/Say_Hello-abhisheksharma200202%40gmail.com-0e75b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksharma200202@gmail.com)
+<img src="https://streak-stats.demolab.com/?user=sharmaabhishek01&theme=radical&hide_border=true" alt="GitHub streak"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="footer"/>
+<br/>
+
+<div align="center">
+
+### Let's build something intelligent together.
+
+[![Get in touch](https://img.shields.io/badge/Get_in_touch-abhisheksharma200202%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisheksharma200202@gmail.com)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:7C3AED&height=100&section=footer" width="100%" alt="footer"/>
