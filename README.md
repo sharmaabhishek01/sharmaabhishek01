@@ -100,7 +100,7 @@ learning:
 <tr>
 <td width="33%" valign="top">
 
-### 📑 [Project 1](https://github.com/sharmaabhishek01/REPO-NAME)
+### 📑 [Project 1](https://multi-agent-rho-sepia.vercel.app/)
 RAG-based assistant for financial document analysis.
 
 `Python` `LangChain` `FastAPI` `React`
