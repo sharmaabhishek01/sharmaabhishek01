@@ -28,11 +28,10 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm an **AI/ML Engineer** with a strong foundation in **Machine Learning, Generative AI and Large Language Models**.
-
-I build intelligent applications with **Retrieval-Augmented Generation (RAG)**, **LangChain**, **FastAPI**, **React.js**, **Docker** and **AWS**.
-
-During my internship I developed AI-powered solutions for **real-world financial analysis and recommendation systems**.
+AI Engineer skilled in Machine Learning, Deep Learning, Generative AI, and NLP, with knowledge of building scalable AI applications using 
+Python, FastAPIs, SQL, LangChain, Hugging Face, TensorFlow and AWS. Hands-on experience developing Retrieval-Augmented 
+Generation (RAG) systems, LLM-powered applications, and end-to-end machine learning solutions. Passionate about solving real-world 
+business problems using AI and data-driven technologies.
 
 </td>
 <td width="40%" valign="top">
